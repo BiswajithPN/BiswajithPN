@@ -39,17 +39,39 @@ Driven by continuous learning and innovation, I constantly explore new technolog
 
 ---
 
-## 📊 GitHub Stats
+## 💼 Experience & Ventures
 
-<div align="center">
+- **NJIX Tech Solutions** — *Co-Founder & Tech Lead* (2026 – Present)  
+  Building custom web platforms, e-commerce engines, and mobile POS systems for retail & enterprise clients · [njix-solutions.vercel.app](https://njix-solutions.vercel.app)
+- **SUDS Pro** — *Digital Marketer & Front-End Developer* (2025 – Present)  
+  Designed and shipped the responsive D2C product site with a direct WhatsApp ordering workflow · [sudspro.netlify.app](https://sudspro.netlify.app/)
 
-</div>
+---
 
-<div align="center">
+## 🚀 Featured Projects
 
-![Metrics](https://raw.githubusercontent.com/BiswajithPN/BiswajithPN/main/github-metrics.svg)
+| Project | Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **Commercial Billing & POS App** | Flutter, Dart, SQLite | Bilingual (EN/TA) mobile POS with Bluetooth ESC-POS thermal receipt printing | Production |
+| **Gokul Traders Store** | React, JavaScript, WhatsApp API | Live bilingual catalog, real-time search & automated estimate cart | [Live](https://gokul-traders.in/) |
+| **Life Tracker** | Flutter, Dart, SQLite | Cross-platform habit, finance & time tracking OS with offline storage | [Repo](https://github.com/BiswajithPN/Life-Tracker) |
+| **AI Smart Home Dashboard** | HTML, CSS, JavaScript | Runner-Up at ZYNEX 2K26 — glassmorphic controls & energy monitoring | [Repo](https://github.com/BiswajithPN/ai-smart-home-dashboard) · [Live](https://ai-smart-home-dashboard.vercel.app/) |
+| **Autonomous Vehicle AI Chatbot** | Python, Groq LLaMA | Specialized LLM assistant for AV perception, logic & safety | [Repo](https://github.com/BiswajithPN/AI-Chatbot) · [Live](https://biswajith-ai.vercel.app/) |
+| **Biswajith Connect** | Firebase Firestore, JS | Invite-only private real-time chat with unique username locks | [Repo](https://github.com/BiswajithPN/Biswajithconnect) · [Live](https://biswajithconnect.netlify.app/) |
 
-</div>
+---
+
+## 🏆 Achievements & Highlights
+
+- 🥈 **Runner-Up — Vibe2Build**, ZYNEX 2K26 National Level Technical Symposium *(PSNA College, Apr 2026)*
+- 🤖 **Participant — INNOVYXA 2K26**, 24-Hour AI Hackathon *(represented Mepco Schlenk Engineering College, Sep 2026)*
+- 🎓 **B.Tech in Artificial Intelligence & Data Science** — Mepco Schlenk Engineering College, Sivakasi
+
+<p align="center">
+  <a href="https://biswajithportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-biswajithportfolio.netlify.app-0A66C2?style=flat&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+  <img src="https://img.shields.io/github/stars/BiswajithPN?affiliations=OWNER&style=flat&label=Stars&color=F59E0B" alt="GitHub stars"/>
+  <img src="https://img.shields.io/github/followers/BiswajithPN?style=flat&label=Followers&color=8B5CF6" alt="GitHub followers"/>
+</p>
 
 ---
 
